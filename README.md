@@ -159,8 +159,7 @@ docker run --rm -it \
   embedded_sensor_pkg
 ```
 
-> **Note:** This does not work on macOS. Docker Desktop on Mac runs containers inside a Linux VM and cannot access PTY devices created on the Mac host. On macOS use the test image below instead.
-
+> **Note:** This does not work on macOS. Docker Desktop on Mac runs containers inside a Linux VM and cannot access PTY devices created on the Mac host.
 ---
 
 ## Design
